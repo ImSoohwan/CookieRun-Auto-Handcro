@@ -1,0 +1,28 @@
+# Virtual environment
+Lib/
+Scripts/
+pyvenv.cfg
+
+# PyInstaller build files
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+temp.py
